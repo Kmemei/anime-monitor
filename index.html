@@ -1,18 +1,35 @@
 <!DOCTYPE html>
 <html><head><meta charset="utf-8"><title>动漫监控</title>
 
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-body{font-family:-apple-system,sans-serif;background:#111;color:#eee;padding:20px;max-width:1100px;margin:auto}
-h1{font-size:22px} .meta{color:#888;font-size:13px;margin-bottom:16px}
-table{width:100%;border-collapse:collapse;font-size:14px}
-th,td{padding:8px 10px;border-bottom:1px solid #2a2a2a;text-align:left}
-th{color:#aaa;font-weight:500}
-tr.soon td{background:#16261a;color:#8f8}
-.err{background:#2a1a1a;border:1px solid #633;padding:10px;border-radius:6px;margin:12px 0;font-size:13px}
+*{box-sizing:border-box}
+body{font-family:-apple-system,sans-serif;background:#0d0f14;color:#e6e6e6;padding:18px;max-width:1200px;margin:auto}
+h1{font-size:22px;margin:0 0 4px} h2{font-size:16px;color:#aaa;margin:26px 0 10px}
+.meta{color:#777;font-size:12px;margin-bottom:4px}
+.err{background:#2a1a1a;border:1px solid #633;padding:10px;border-radius:8px;margin:12px 0;font-size:12px}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+@media(max-width:760px){.week{grid-template-columns:repeat(2,1fr)}}
+.day{background:#161a22;border-radius:8px;padding:8px 10px;min-height:70px}
+.day h3{margin:0 0 6px;font-size:13px;color:#8fb8ff}
+.day ul{margin:0;padding:0;list-style:none;font-size:12px;line-height:1.6}
+.day li{color:#cfd6e6} .day li span{color:#667}
+.none{color:#445}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}
+.card{background:#161a22;border-radius:10px;overflow:hidden;border:2px solid transparent}
+.card.soon{border-color:#2f5a35}
+.card img,.noimg{width:100%;aspect-ratio:2/3;object-fit:cover;display:block;background:#222}
+.noimg{display:flex;align-items:center;justify-content:center;color:#555;font-size:12px}
+.cinfo{padding:8px}
+.cname{font-size:13px;font-weight:600;margin-bottom:3px}
+.cmeta{font-size:11px;color:#889}
+.cnext{font-size:11px;color:#7a9;margin-top:2px;min-height:14px}
 </style></head><body>
 <h1>🍥 动漫监控</h1>
-<div class="meta">最后运行：2026-12-10 10:00 · 共 13 部 · 本页每 60 秒刷新 · 绿色 = 一周内有更新</div>
+<div class="meta">最后运行：2026-12-10 10:00 · 共 13 部 · 静态页 · 绿色边框 = 一周内有更新</div>
 
-<table><tr><th>名称</th><th>状态</th><th>进度</th><th>最近更新</th><th>下一集</th><th>下次更新</th></tr>
-<tr class='soon'><td>仙逆</td><td>Returning Series</td><td>170/200</td><td>2026-12-06 周日</td><td>171</td><td>2026-12-13</td></tr><tr><td>神墓</td><td>Returning Series</td><td>52/52</td><td>2026-07-23 周四</td><td>-</td><td>-</td></tr><tr><td>剑来</td><td>Returning Series</td><td>27/27</td><td>2026-04-25 周六</td><td>-</td><td>-</td></tr><tr class='soon'><td>遮天</td><td>Returning Series</td><td>193/208</td><td>2026-12-08 周二</td><td>194</td><td>2026-12-15</td></tr><tr><td>完美世界</td><td>Returning Series</td><td>288/338</td><td>2026-09-24 周四</td><td>289</td><td>2026-12-31</td></tr><tr class='soon'><td>光阴之外</td><td>Returning Series</td><td>51/54</td><td>2026-12-05 周六</td><td>52</td><td>2026-12-12</td></tr><tr class='soon'><td>沧元图</td><td>Returning Series</td><td>106/121</td><td>2026-12-04 周五</td><td>107</td><td>2026-12-11</td></tr><tr class='soon'><td>一斩苍穹</td><td>Returning Series</td><td>21/26</td><td>2026-12-07 周一</td><td>22</td><td>2026-12-14</td></tr><tr><td>师兄啊师兄</td><td>Ended</td><td>169/169</td><td>2026-11-25 周三</td><td>-</td><td>-</td></tr><tr class='soon'><td>诛仙</td><td>Returning Series</td><td>18/26</td><td>2026-12-03 周四</td><td>19</td><td>2026-12-10</td></tr><tr class='soon'><td>凡人修仙传</td><td>Returning Series</td><td>203/211</td><td>2026-12-05 周六</td><td>204</td><td>2026-12-12</td></tr><tr class='soon'><td>择日飞升</td><td>Returning Series</td><td>23/30</td><td>2026-12-05 周六</td><td>24</td><td>2026-12-12</td></tr><tr class='soon'><td>牧神记</td><td>Returning Series</td><td>112/115</td><td>2026-12-06 周日</td><td>113</td><td>2026-12-13</td></tr>
-</table></body></html>
+<h2>本周更新</h2>
+<div class="week"><div class="day"><h3>周一</h3><ul><li>一斩苍穹 <span>21/26</span></li></ul></div><div class="day"><h3>周二</h3><ul><li>遮天 <span>193/208</span></li></ul></div><div class="day"><h3>周三</h3><ul><li class='none'>—</li></ul></div><div class="day"><h3>周四</h3><ul><li>神墓 <span>52/52</span></li><li>完美世界 <span>288/338</span></li><li>诛仙 <span>18/26</span></li></ul></div><div class="day"><h3>周五</h3><ul><li>沧元图 <span>106/121</span></li><li>沧元图番外：元初山 <span>7/7</span></li></ul></div><div class="day"><h3>周六</h3><ul><li>剑来 <span>27/27</span></li><li>光阴之外 <span>51/54</span></li><li>凡人修仙传 <span>203/211</span></li><li>择日飞升 <span>23/30</span></li></ul></div><div class="day"><h3>周日</h3><ul><li>仙逆 <span>170/200</span></li><li>牧神记 <span>112/115</span></li></ul></div></div>
+<h2>全部</h2>
+<div class="grid"><div class="card soon"><img loading="lazy" src="https://image.tmdb.org/t/p/w300/zlJ4dqSnoraUSB821BZEGUcveP9.jpg" alt="仙逆"><div class="cinfo"><div class="cname">仙逆</div><div class="cmeta">Returning Series · 170/200</div><div class="cnext">下集 171 · 2026-12-13</div></div></div><div class="card"><img loading="lazy" src="https://image.tmdb.org/t/p/w300/h9eVMvU71tASt6rXqsx0zCEueEz.jpg" alt="神墓"><div class="cinfo"><div class="cname">神墓</div><div class="cmeta">Returning Series · 52/52</div><div class="cnext"></div></div></div><div class="card"><img loading="lazy" src="https://image.tmdb.org/t/p/w300/44LJUcedKZ7fsFeWeOvtLIJzEU.jpg" alt="剑来"><div class="cinfo"><div class="cname">剑来</div><div class="cmeta">Returning Series · 27/27</div><div class="cnext"></div></div></div><div class="card soon"><img loading="lazy" src="https://image.tmdb.org/t/p/w300/z9JNGlJ8eGy6S6SOlBhpmxjjXGT.jpg" alt="遮天"><div class="cinfo"><div class="cname">遮天</div><div class="cmeta">Returning Series · 193/208</div><div class="cnext">下集 194 · 2026-12-15</div></div></div><div class="card"><img loading="lazy" src="https://image.tmdb.org/t/p/w300/mNJPCv2dLADVVSgLlzsMJoXdTmb.jpg" alt="完美世界"><div class="cinfo"><div class="cname">完美世界</div><div class="cmeta">Returning Series · 288/338</div><div class="cnext">下集 289 · 2026-12-31</div></div></div><div class="card soon"><img loading="lazy" src="https://image.tmdb.org/t/p/w300/8dsHBXebJFzYYvpG5FqZiULuJfO.jpg" alt="光阴之外"><div class="cinfo"><div class="cname">光阴之外</div><div class="cmeta">Returning Series · 51/54</div><div class="cnext">下集 52 · 2026-12-12</div></div></div><div class="card soon"><img loading="lazy" src="https://image.tmdb.org/t/p/w300/lrVScUD6IdkpVkAeHEsYSTdAT8D.jpg" alt="沧元图"><div class="cinfo"><div class="cname">沧元图</div><div class="cmeta">Returning Series · 106/121</div><div class="cnext">下集 107 · 2026-12-11</div></div></div><div class="card soon"><img loading="lazy" src="https://image.tmdb.org/t/p/w300/7uLDxV2NKSA1qDODbJg7cw755ao.jpg" alt="一斩苍穹"><div class="cinfo"><div class="cname">一斩苍穹</div><div class="cmeta">Returning Series · 21/26</div><div class="cnext">下集 22 · 2026-12-14</div></div></div><div class="card"><img loading="lazy" src="https://image.tmdb.org/t/p/w300/xVjWvorankXeJBMUnzYywlHpwfe.jpg" alt="师兄啊师兄"><div class="cinfo"><div class="cname">师兄啊师兄</div><div class="cmeta">Ended · 169/169</div><div class="cnext"></div></div></div><div class="card soon"><img loading="lazy" src="https://image.tmdb.org/t/p/w300/qhE3JmBg9aSxB4h1vr84Uc10gjJ.jpg" alt="诛仙"><div class="cinfo"><div class="cname">诛仙</div><div class="cmeta">Returning Series · 18/26</div><div class="cnext">下集 19 · 2026-12-10</div></div></div><div class="card soon"><img loading="lazy" src="https://image.tmdb.org/t/p/w300/ernIpey6ZaqAzaZU0T8UUxJdL0m.jpg" alt="凡人修仙传"><div class="cinfo"><div class="cname">凡人修仙传</div><div class="cmeta">Returning Series · 203/211</div><div class="cnext">下集 204 · 2026-12-12</div></div></div><div class="card soon"><img loading="lazy" src="https://image.tmdb.org/t/p/w300/5NKojVuw2Jf0dT9nSgGPlLiBQV5.jpg" alt="择日飞升"><div class="cinfo"><div class="cname">择日飞升</div><div class="cmeta">Returning Series · 23/30</div><div class="cnext">下集 24 · 2026-12-12</div></div></div><div class="card soon"><img loading="lazy" src="https://image.tmdb.org/t/p/w300/oCyDIpU3K5IlP7SwgPQEjtgczy.jpg" alt="牧神记"><div class="cinfo"><div class="cname">牧神记</div><div class="cmeta">Returning Series · 112/115</div><div class="cnext">下集 113 · 2026-12-13</div></div></div></div>
+</body></html>
